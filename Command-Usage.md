@@ -7,11 +7,11 @@
 General commands used to operate EpicJobs.
 * /jobs
 * /jobs `help`
-* /jobs `list` [mine]
-* /jobs `info` <job>
-* /jobs `claim` <job>
-* /jobs `abandon` [job]
-* /jobs `tp|teleport` [job]
+* /jobs `list [mine]`
+* /jobs `info <job>`
+* /jobs `claim <job>`
+* /jobs `abandon [job]`
+* /jobs `tp|teleport [job]`
 
 
 
