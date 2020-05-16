@@ -20,6 +20,7 @@ General commands used to operate EpicJobs.
 
 ### Reviewer commands
 * /jobs `list done`
+* /jobs `reopen <job>`
 * /jobs `complete <job>`
 * /jobs `create <project> <category> <description>`
 
