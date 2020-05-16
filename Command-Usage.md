@@ -7,11 +7,27 @@
 General commands used to operate EpicJobs.
 * /jobs
 * /jobs `help`
-* /jobs `list [mine]`
+* /jobs `list`
 * /jobs `info <job>`
 * /jobs `claim <job>`
 * /jobs `abandon [job]`
 * /jobs `tp|teleport [job]`
 
+### User commands
+* /jobs `list mine`
+* /jobs `list near`
+* /jobs `log`
+
+### Reviewer commands
+* /jobs `list done`
+* /jobs `complete <job>`
+* /jobs `create <project> <category> <description>`
+
+### Project commands
+* /projects
+* /projects `help`
+* /projects `list [all]`
+* /projects `create <project>`
+* /projects `complete <project>`
 
 
